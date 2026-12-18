@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eddy YANG - My Town</title>
+    <link href="css/style.css" rel="stylesheet">
+  </head>
+  <body id="top">
+    <!-- ===== Main menu ===== -->
+    <nav class="menu">
+      <ul>
+        <li><a href="index.html">My CV</a></li>
+        <li><a href="interests.html">My Interests</a></li>
+        <li><a href="books-films.html">Books &amp; Films</a></li>
+        <li><a href="town.html" class="current">My Town</a></li>
+        <li><a href="iut.html">The IUT</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <h1>An Introduction to My Town</h1>
+
+      <!-- ===== Audio integrated with the HTML5 <audio> tag (2 minutes maximum) ===== -->
+      <section class="card">
+        <h2>Listen to my presentation of Le Plessis-Robinson</h2>
+        <p>In this short audio recording (less than 2 minutes), I introduce the town where I live.</p>
+        <audio controls>
+          <source src="audio/town.mp3" type="audio/mpeg">
+          Your browser does not support the HTML5 audio tag.
+          <a href="audio/town.mp3">Download the audio file</a>.
+        </audio>
+      </section>
+
+      <!-- ===== Short written summary of the audio ===== -->
+      <section class="card">
+        <h2>My town in a few words</h2>
+        <ul>
+          <li><strong>Location:</strong> in the Hauts-de-Seine department (92), about 10 km south-west of Paris</li>
+          <li><strong>Population:</strong> about 29,000 inhabitants</li>
+          <li><strong>What I like:</strong> the town centre with its colourful buildings, the parks and green spaces
+            such as the Henri-Sellier park and the Étang Colbert pond</li>
+        </ul>
+      </section>
+
+      <!-- ===== Clickable map of the town: each zone opens the website of the place ===== -->
+      <section class="card">
+        <h2>Map of my town</h2>
+        <p>Click on a place on the map to visit its website.</p>
+        <p class="map">
+          <img src="images/town-map.png" alt="Map of Le Plessis-Robinson with five important places" usemap="#town-map" width="800" height="495">
+          <!-- coords of a rectangle: left, top, right, bottom (in pixels) -->
+          <map name="town-map">
+            <area shape="rect" coords="350,220,471,252" href="https://www.plessis-robinson.com/" target="_blank" rel="noopener" alt="Town hall and town centre">
+            <area shape="rect" coords="522,268,699,300" href="https://www.hauts-de-seine.fr/le-parc-henri-sellier" target="_blank" rel="noopener" alt="Henri-Sellier park">
+            <area shape="rect" coords="585,147,730,179" href="https://www.hauts-de-seine.fr/le-jardin-de-letang-colbert" target="_blank" rel="noopener" alt="Colbert pond">
+            <area shape="rect" coords="296,324,465,355" href="https://maisondesarts.plessis-robinson.com/" target="_blank" rel="noopener" alt="Maison des Arts">
+            <area shape="rect" coords="92,281,259,312" href="https://www.plessis-robinson.com/les-equipements-sportifs" target="_blank" rel="noopener" alt="Parc des Sports">
+          </map>
+        </p>
+      </section>
+
+      <!-- ===== Photo and description of each place ===== -->
+      <section class="card">
+        <h2>Important places</h2>
+
+        <section class="place">
+          <a href="https://www.plessis-robinson.com/" target="_blank" rel="noopener"><img src="images/town-hall.jpg" alt="Town hall square in Le Plessis-Robinson" width="240" height="180"></a>
+          <h3>1. Town hall and town centre</h3>
+          <p>The town hall is in the <em>Cœur de Ville</em> district, the centre of the town.</p>
+          <p><a href="https://www.plessis-robinson.com/" target="_blank" rel="noopener">Website of the town</a></p>
+        </section>
+
+        <section class="place">
+          <a href="https://www.hauts-de-seine.fr/le-parc-henri-sellier" target="_blank" rel="noopener"><img src="images/henri-sellier.jpg" alt="Terrace lined with trees in the Henri-Sellier park" width="240" height="180"></a>
+          <h3>2. Henri-Sellier park</h3>
+          <p>This large park is on the former estate of the lords of Le Plessis.</p>
+          <p><a href="https://www.hauts-de-seine.fr/le-parc-henri-sellier" target="_blank" rel="noopener">Website of the park</a></p>
+        </section>
+
+        <section class="place">
+          <a href="https://www.hauts-de-seine.fr/le-jardin-de-letang-colbert" target="_blank" rel="noopener"><img src="images/colbert.jpg" alt="The Colbert pond in autumn" width="240" height="180"></a>
+          <h3>3. Colbert pond</h3>
+          <p>This pond was dug in 1682 by order of Colbert, a minister of Louis XIV. It stored rainwater to supply the fountains and ponds of the Sceaux park.</p>
+          <p><a href="https://www.hauts-de-seine.fr/le-jardin-de-letang-colbert" target="_blank" rel="noopener">Website of the garden</a></p>
+        </section>
+
+        <section class="place">
+          <a href="https://maisondesarts.plessis-robinson.com/" target="_blank" rel="noopener"><img src="images/maison-des-arts.jpg" alt="Front of the Maison des Arts" width="240" height="152"></a>
+          <h3>4. Maison des Arts</h3>
+          <p>This is the cultural centre of the town, with a theatre, a cinema and a library.</p>
+          <p><a href="https://maisondesarts.plessis-robinson.com/" target="_blank" rel="noopener">Website of the Maison des Arts</a></p>
+        </section>
+
+        <section class="place">
+          <a href="https://www.plessis-robinson.com/les-equipements-sportifs" target="_blank" rel="noopener"><img src="images/parc-des-sports.jpg" alt="Parc des Sports stop on the T10 tram line" width="240" height="180"></a>
+          <h3>5. Parc des Sports</h3>
+          <p>This is a large sports centre with its own stop on the T10 tram line, shown in the photo.</p>
+          <p><a href="https://www.plessis-robinson.com/les-equipements-sportifs" target="_blank" rel="noopener">Sports equipements of the town</a></p>
+        </section>
+      </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+      <p><a href="#top">Back to top</a></p>
+    </footer>
+  </body>
+</html>

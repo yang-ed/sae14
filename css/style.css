@@ -1,0 +1,276 @@
+/* =========================================================
+   SAÉ 14 - Se présenter sur Internet - Eddy YANG
+   Shared stylesheet: the same style is used on every page
+   ========================================================= */
+
+/* ----- General settings ----- */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #222222;
+  background-color: #eef4f6;
+}
+
+h1,
+h2,
+h3 {
+  color: #157970;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2rem;
+}
+
+a {
+  color: #2f5d8c;
+}
+
+a:hover {
+  color: #c0392b;
+}
+
+/* ----- Main menu (list without bullets, links as buttons) ----- */
+.menu {
+  background-color: #0c1530;
+}
+
+.menu ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  list-style-type: none;
+  margin: 0;
+  padding: 10px;
+}
+
+.menu a {
+  display: inline-block;
+  padding: 10px 20px;
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.menu a:hover {
+  color: #ffffff;
+  background-color: #3a5290;
+}
+
+.menu a:focus {
+  outline: 3px solid #f1c40f;
+}
+
+/* Current page in the menu */
+.menu .current {
+  background-color: #3a5290;
+}
+
+/* ----- Main content: centred block ----- */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 10px 20px 30px;
+}
+
+/* Content boxes */
+.card {
+  margin-bottom: 25px;
+  padding: 15px 25px;
+  background: linear-gradient(135deg, #85ffff, #0e6fcf);
+  border-radius: 15px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* ----- CV: a white sheet with two columns (flexbox) ----- */
+.cv {
+  display: flex;
+  margin: 30px auto;
+  padding: 0;
+  background-color: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* Left column */
+.cv-side {
+  width: 210px;
+  padding: 30px 25px;
+  color: #ffffff;
+  background-color: #0c1530;
+}
+
+.cv-side img {
+  display: block;
+  margin: 0 auto;
+  border: 4px solid #ffffff;
+  border-radius: 50%;
+}
+
+.cv-side h2 {
+  margin: 25px 0 10px;
+  padding-bottom: 5px;
+  font-size: 1.1rem;
+  color: #ffffff;
+  border-bottom: 1px solid #ffffff;
+}
+
+.cv-side ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.cv-side li {
+  margin-bottom: 5px;
+}
+
+.cv-side a {
+  color: #ffffff;
+}
+
+/* Right column */
+.cv-main {
+  width: 570px;
+  padding: 30px 35px;
+}
+
+.cv-main h1 {
+  margin: 0;
+  text-align: left;
+}
+
+.cv-main h2 {
+  margin: 30px 0 15px;
+  padding-bottom: 5px;
+  font-size: 1.3rem;
+  border-bottom: 2px solid #157970;
+}
+
+.cv-main h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #222222;
+}
+
+.cv-main p {
+  margin: 0;
+}
+
+.cv-main ul {
+  margin: 5px 0 0;
+  padding-left: 20px;
+}
+
+/* One line of the CV: the date (dt) on the left, the description (dd) on the right */
+.cv-main dt {
+  float: left;
+  font-weight: bold;
+}
+
+.cv-main dd {
+  margin: 0 0 20px 135px;
+}
+
+/* ----- Image map: keep its real size so the zones stay correct ----- */
+.map {
+  overflow-x: auto;
+  text-align: center;
+}
+
+/* ----- My Town: the text flows around the photo of the place ----- */
+.place {
+  min-height: 180px;
+  margin-bottom: 25px;
+}
+
+.place img {
+  float: left;
+  margin-right: 25px;
+  border-radius: 6px;
+}
+
+.place h3,
+.place p {
+  margin: 0 0 8px;
+}
+
+/* ----- Books & Films: the text flows around the poster ----- */
+.media {
+  min-height: 330px;
+}
+
+.media img {
+  float: left;
+  margin: 10px 25px 10px 0;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.media p {
+  text-align: justify;
+}
+
+/* ----- Videos and audio ----- */
+video,
+iframe {
+  display: block;
+  max-width: 100%;
+  margin: 15px auto;
+  border: none;
+  background-color: #000000;
+}
+
+audio {
+  display: block;
+  width: 100%;
+  margin: 15px 0;
+}
+
+/* ----- Footer ----- */
+footer {
+  padding: 15px;
+  text-align: center;
+  color: #ffffff;
+  background-color: #0c1530;
+}
+
+footer a {
+  color: #ffffff;
+}
+
+footer p {
+  margin: 5px 0;
+}
+
+/* ----- Small screens (phones): one column ----- */
+@media (max-width: 650px) {
+  .cv {
+    flex-direction: column;
+    margin: 20px;
+  }
+
+  .cv-side,
+  .cv-main {
+    width: auto;
+  }
+
+  video,
+  iframe {
+    height: 180px;
+  }
+
+  .cv-main dt,
+  .place img,
+  .media img {
+    float: none;
+  }
+
+  .cv-main dd {
+    margin-left: 0;
+  }
+}

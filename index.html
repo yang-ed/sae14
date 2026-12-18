@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eddy YANG - My CV</title>
+    <!-- One shared stylesheet for every page of the website -->
+    <link href="css/style.css" rel="stylesheet">
+  </head>
+  <body id="top">
+    <!-- ===== Main menu: same on every page, the current page has the class "current" ===== -->
+    <nav class="menu">
+      <ul>
+        <li><a href="index.html" class="current">My CV</a></li>
+        <li><a href="interests.html">My Interests</a></li>
+        <li><a href="books-films.html">Books &amp; Films</a></li>
+        <li><a href="town.html">My Town</a></li>
+        <li><a href="iut.html">The IUT</a></li>
+      </ul>
+    </nav>
+
+    <!-- ===== The CV: one sheet with two columns (flexbox) ===== -->
+    <main class="cv">
+
+      <!-- ===== Left column: photo, personal details, languages, skills, interests ===== -->
+      <section class="cv-side">
+        <img src="images/photo.jpg" alt="Profile picture of Eddy YANG" width="150" height="150">
+
+        <h2>Personal details</h2>
+        <ul>
+          <li>18 years old</li>
+          <li>Le Plessis-Robinson</li>
+        </ul>
+        <address><a href="mailto:eddyyfr@hotmail.com">eddyyfr@hotmail.com</a></address>
+
+        <h2>Languages</h2>
+        <ul>
+          <li>French</li>
+          <li>English</li>
+          <li>Mandarin</li>
+          <li>Spanish</li>
+        </ul>
+
+        <h2>Skills</h2>
+        <ul>
+          <li>Network basics: LAN, Ethernet, MAC addresses</li>
+          <li>Linux: command line, permissions, Bash scripts</li>
+          <li>Virtual machines (VirtualBox)</li>
+          <li>HTML5 and CSS3</li>
+          <li>Customer service</li>
+        </ul>
+
+        <h2>Interests</h2>
+        <ul>
+          <li>Boxing (sanda, muay thai)</li>
+          <li>Lion dance</li>
+          <li>Badminton</li>
+          <li>Video games</li>
+        </ul>
+        <p><a href="interests.html">Read more</a></p>
+      </section>
+
+      <!-- ===== Right column: name, education, work experience ===== -->
+      <section class="cv-main">
+        <h1>Eddy YANG</h1>
+        <p>Student in Networks &amp; Telecommunications</p>
+
+        <!-- Educational background: dt = date, dd = description (most recent first) -->
+        <h2>Educational background</h2>
+        <dl>
+          <dt>2026 - today</dt>
+          <dd>
+            <h3>BUT in Networks and Telecommunications (R&amp;T)</h3>
+            <p><a href="https://www.iut-velizy-rambouillet.uvsq.fr/" target="_blank" rel="noopener">IUT of Vélizy</a> (UVSQ) - 1st year</p>
+          </dd>
+          <dt>2026</dt>
+          <dd>
+            <h3>Technological baccalaureate (BAC STI2D)</h3>
+            <p>Institution Sainte-Marie, Antony</p>
+            <p>Specialty: Digital Information Systems (SIN), with honours (<em>mention Bien</em>)</p>
+          </dd>
+        </dl>
+
+        <!-- Previous work experience (most recent first) -->
+        <h2>Work experience</h2>
+        <dl>
+          <dt>Since 2024</dt>
+          <dd>
+            <h3>Waiter and bartender</h3>
+            <p>Le Reinitas, Le Plessis-Robinson - during the holidays</p>
+            <ul>
+              <li>Serving customers in the restaurant</li>
+              <li>Preparing drinks at the bar</li>
+            </ul>
+          </dd>
+          <dt>Dec. 2022</dt>
+          <dd>
+            <h3>Work experience internship</h3>
+            <p>Pharmacie Straub</p>
+            <ul>
+              <li>Observing the job of a pharmacist</li>
+              <li>Counting the stock and putting away the deliveries</li>
+            </ul>
+          </dd>
+        </dl>
+      </section>
+    </main>
+
+    <!-- ===== Footer: same on every page ===== -->
+    <footer>
+      <p><a href="#top">Back to top</a></p>
+    </footer>
+  </body>
+</html>
